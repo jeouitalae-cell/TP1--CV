@@ -1,186 +1,271 @@
 
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CV professionnel de Alae Jeouit">
+    <meta name="description" content="CV de Alae Jeouit - Développeuse Web Junior">
     <title>CV - Alae Jeouit</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- En-tête du CV -->
-    <header class="cv__entete">
-
-        <img
-            class="cv__photo"
-            src="photo.jpg"
-            alt="Photo de profil de Alae Jeouit"
-        >
-
-        <div class="cv__identite">
-            <h1>Alae Jeouit</h1>
-            <p>Étudiante en Développement des Médias Numériques</p>
-        </div>
-
-        <address class="cv__coordonnees">
-            <ul>
-                <li>
-                    Email :
-                    <a href="mailto:jeouitalae@gmail.com">
-                        jeouitalae@gmail.com
-                    </a>
-                </li>
-
-                <li>
-                    Ville : Oujda, Maroc
-                </li>
-
-                <li>
-                    GitHub :
-                    <a href="https://github.com/jeouitalae-cell"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        jeouitalae-cell
-                    </a>
-                </li>
-            </ul>
-        </address>
-
-    </header>
-
-    <!-- Contenu principal -->
     <main class="cv">
 
-        <!-- Profil -->
-        <section class="cv__section">
-            <h2>Profil</h2>
+        <!-- EN-TETE -->
+        <header class="cv__header">
 
-            <p>
-                Étudiante en Bachelor Développement des Médias Numériques
-                à l'EST Oujda, diplômée d'un DUT en Web Design et
-                Marketing Digital. Motivée, sérieuse et passionnée
-                par le développement web et les nouvelles technologies.
+            <div class="cv__header-info">
+                <h1 class="cv__name">Alae JEOUIT</h1>
+                <p class="cv__job">Web développeuse Junior</p>
+
+                <address class="cv__contact">
+                    <ul class="cv__contact-list">
+                        <li>
+                            <span>Email :</span>
+                            <a href="mailto:jeouitalae@gmail.com">
+                                jeouitalae@gmail.com
+                            </a>
+                        </li>
+
+                        <li>
+                            <span>Téléphone :</span>
+                            <a href="tel:+212643689966">
+                                +212 643 689 966
+                            </a>
+                        </li>
+
+                        <li>
+                            <span>Adresse :</span>
+                            Oujda, Maroc
+                        </li>
+
+                        <li>
+                            <span>GitHub :</span>
+                            <a href="https://github.com/jeouitalae-cell">
+                                jeouitalae-cell
+                            </a>
+                        </li>
+                    </ul>
+                </address>
+            </div>
+
+            <figure class="cv__photo-container">
+                <img
+                    class="cv__photo"
+                    src="photo.jpg"
+                    alt="Photo de Alae Jeouit"
+                >
+            </figure>
+
+        </header>
+
+        <!-- PROFIL -->
+        <section class="cv__section">
+            <h2 class="cv__section-title">PROFIL PROFESSIONNEL</h2>
+
+            <p class="cv__profile">
+                Je suis diplômée d'un Diplôme Universitaire de Technologie
+                (DUT) en Web Design et Marketing Digital de l'École
+                Supérieure de Technologie d'Oujda, après l'obtention de
+                mon baccalauréat scientifique. Actuellement étudiante en
+                Bachelor Développement des Médias Numériques, je suis
+                motivée et désireuse de mettre en pratique mes compétences
+                techniques et créatives dans des projets innovants.
             </p>
         </section>
 
-        <!-- Formation -->
+        <!-- EXPERIENCES -->
         <section class="cv__section">
-            <h2>Formation</h2>
+            <h2 class="cv__section-title">EXPÉRIENCES PROFESSIONNELLES</h2>
 
-            <article class="formation">
-                <h3>Bachelor Développement des Médias Numériques</h3>
-                <p>École Supérieure de Technologie - Oujda</p>
-                <time datetime="2026">2026 - En cours</time>
+            <article class="cv__entry">
+
+                <div class="cv__date">
+                    <time datetime="2026-04">04/2026</time> –
+                    <time datetime="2026-06">06/2026</time>
+                    <p>Oujda, Maroc</p>
+                </div>
+
+                <div class="cv__details">
+                    <h3>YANO IT SOLUTIONS</h3>
+                    <p class="cv__role">Développement web et design graphique</p>
+                    <p>
+                        Développement de sites web, recherches marketing
+                        et création de supports graphiques, avec une
+                        participation active aux projets digitaux de
+                        l'entreprise.
+                    </p>
+                </div>
+
             </article>
 
-            <article class="formation">
-                <h3>DUT Web Design et Marketing Digital</h3>
-                <p>École Supérieure de Technologie - Oujda</p>
-                <time datetime="2024">2024 - 2026</time>
+            <article class="cv__entry">
+
+                <div class="cv__date">
+                    <time datetime="2025-07">07/2025</time> – Présent
+                    <p>Oujda, Maroc</p>
+                </div>
+
+                <div class="cv__details">
+                    <h3>Enactus EST Oujda</h3>
+                    <p class="cv__role">Vice-responsable événementiel</p>
+                    <ul>
+                        <li>Coordination des équipes événementielles.</li>
+                        <li>Gestion du budget événementiel.</li>
+                        <li>Élaboration de plans de communication.</li>
+                        <li>Organisation de réunions de suivi.</li>
+                    </ul>
+                </div>
+
             </article>
 
-            <article class="formation">
-                <h3>Baccalauréat scientifique</h3>
-                <p>Maroc</p>
+            <article class="cv__entry">
+
+                <div class="cv__date">
+                    <time datetime="2025-06">06/2025</time> –
+                    <time datetime="2025-07">07/2025</time>
+                    <p>Oujda, Maroc</p>
+                </div>
+
+                <div class="cv__details">
+                    <h3>ADSQUAD</h3>
+                    <p class="cv__role">Community Manager</p>
+                    <ul>
+                        <li>Création et gestion de contenu pour les réseaux sociaux.</li>
+                        <li>Surveillance des interactions et modération.</li>
+                        <li>Conception de campagnes de marketing numérique.</li>
+                    </ul>
+                </div>
+
             </article>
+
+            <article class="cv__entry">
+
+                <div class="cv__date">
+                    <time datetime="2024-10">10/2024</time> –
+                    <time datetime="2025-07">07/2025</time>
+                    <p>Oujda, Maroc</p>
+                </div>
+
+                <div class="cv__details">
+                    <h3>Enactus EST Oujda</h3>
+                    <p class="cv__role">Membre actif – Cellule événementielle</p>
+                    <ul>
+                        <li>Participation à la planification des événements.</li>
+                        <li>Aide à l'organisation des activités.</li>
+                    </ul>
+                </div>
+
+            </article>
+
         </section>
 
-        <!-- Expériences professionnelles -->
+        <!-- FORMATION -->
         <section class="cv__section">
-            <h2>Expériences professionnelles</h2>
+            <h2 class="cv__section-title">FORMATION</h2>
 
-            <article class="experience">
-                <h3>Stage en Marketing Digital</h3>
-                <p class="experience__entreprise">Adsquad - Oujda</p>
-                <time datetime="2025-06">Juin 2025</time>
+            <article class="cv__entry">
+
+                <div class="cv__date">
+                    2026 – Présent
+                    <p>Oujda, Maroc</p>
+                </div>
+
+                <div class="cv__details">
+                    <h3>Bachelor Développement des Médias Numériques</h3>
+                    <p>École Supérieure de Technologie d'Oujda</p>
+                </div>
+
+            </article>
+
+            <article class="cv__entry">
+
+                <div class="cv__date">
+                    10/2024 – 06/2026
+                    <p>Oujda, Maroc</p>
+                </div>
+
+                <div class="cv__details">
+                    <h3>DUT Web Design et Marketing Digital</h3>
+                    <p>École Supérieure de Technologie d'Oujda</p>
+                    <p>
+                        Diplômée d'un DUT avec des compétences en
+                        développement web (HTML, CSS, JavaScript, PHP,
+                        MySQL, WordPress), UX/UI Design, marketing digital,
+                        SEO, création graphique et sécurité web.
+                    </p>
+                </div>
+
+            </article>
+
+            <article class="cv__entry">
+
+                <div class="cv__date">
+                    2023 – 2024
+                    <p>Maroc</p>
+                </div>
+
+                <div class="cv__details">
+                    <h3>Baccalauréat scientifique</h3>
+                    <p>Lycée Mohammed Abid El Jabiri</p>
+                    <p>Option : Sciences physiques</p>
+                </div>
+
+            </article>
+
+        </section>
+
+        <!-- COMPETENCES -->
+        <section class="cv__section">
+            <h2 class="cv__section-title">COMPÉTENCES</h2>
+
+            <div class="cv__columns">
 
                 <ul>
-                    <li>Création de contenus digitaux.</li>
-                    <li>Participation à la création de scripts vidéo.</li>
-                    <li>Utilisation de Canva et Photoshop.</li>
-                    <li>Découverte du SEO et de Google Ads.</li>
+                    <li>Travail en équipe</li>
+                    <li>Communication</li>
+                    <li>Capacité d'organisation</li>
                 </ul>
-            </article>
-
-            <article class="experience">
-                <h3>Projet de fin d'études - Développement Web</h3>
-                <p class="experience__entreprise">Yano IT Solution</p>
 
                 <ul>
-                    <li>Développement d'une application web.</li>
-                    <li>Utilisation de HTML, CSS et Bootstrap.</li>
-                    <li>Développement avec JavaScript et PHP.</li>
-                    <li>Gestion de base de données avec MySQL.</li>
+                    <li>Développement Front-End</li>
+                    <li>HTML, CSS, JavaScript</li>
+                    <li>React, Bootstrap</li>
                 </ul>
-            </article>
+
+                <ul>
+                    <li>Développement Back-End</li>
+                    <li>PHP, SQL</li>
+                    <li>Base de données</li>
+                </ul>
+
+                <ul>
+                    <li>Adobe Photoshop</li>
+                    <li>Adobe Illustrator</li>
+                    <li>Figma, UX Design</li>
+                </ul>
+
+            </div>
         </section>
 
-        <!-- Compétences -->
+        <!-- LANGUES -->
         <section class="cv__section">
-            <h2>Compétences techniques</h2>
+            <h2 class="cv__section-title">LANGUES</h2>
 
-            <ul class="competences">
-                <li class="competences__item competences__item--principale">
-                    HTML
-                </li>
-
-                <li class="competences__item competences__item--principale">
-                    CSS
-                </li>
-
-                <li class="competences__item">JavaScript</li>
-                <li class="competences__item">PHP</li>
-                <li class="competences__item">Python</li>
-                <li class="competences__item">Java</li>
-                <li class="competences__item">MySQL</li>
-                <li class="competences__item">Bootstrap</li>
-                <li class="competences__item">WordPress</li>
-                <li class="competences__item">Git et GitHub</li>
-                <li class="competences__item">Photoshop</li>
-                <li class="competences__item">Canva</li>
-            </ul>
+            <div class="cv__columns cv__columns--languages">
+                <p><strong>Arabe :</strong> Langue maternelle</p>
+                <p><strong>Français :</strong> DELF B2</p>
+                <p><strong>Anglais :</strong> B2 – Rosetta Stone</p>
+            </div>
         </section>
 
-        <!-- Langues -->
-        <section class="cv__section">
-            <h2>Langues</h2>
-
-            <ul class="cv__liste">
-                <li>Arabe : langue maternelle</li>
-                <li>Français : à préciser</li>
-                <li>Anglais : à préciser</li>
-            </ul>
-        </section>
-
-        <!-- Activités -->
-        <section class="cv__section">
-            <h2>Activités associatives</h2>
-
-            <article>
-                <h3>Enactus - EST Oujda</h3>
-                <p>Vice-responsable Event</p>
-                <p>Participation à l'organisation et à la coordination
-                   des événements associatifs.</p>
-            </article>
-        </section>
+        <footer class="cv__footer">
+            <p>© 2026 – Alae Jeouit</p>
+        </footer>
 
     </main>
-
-    <!-- Pied de page -->
-    <footer class="cv__footer">
-        <p>
-            Retrouvez-moi sur
-            <a href="https://github.com/jeouitalae-cell"
-               target="_blank"
-               rel="noopener noreferrer">
-                GitHub
-            </a>
-        </p>
-    </footer>
 
 </body>
 </html>
