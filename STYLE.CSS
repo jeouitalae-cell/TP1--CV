@@ -1,0 +1,241 @@
+
+/* ==============================
+   1. VARIABLES CSS
+============================== */
+
+:root {
+    --couleur-principale: #263b5a;
+    --couleur-secondaire: #496b91;
+    --couleur-fond: #f3f5f8;
+    --couleur-blanche: #ffffff;
+    --couleur-texte: #333333;
+    --couleur-bordure: #dce2e9;
+
+    --espace-petit: 0.5rem;
+    --espace-moyen: 1rem;
+    --espace-grand: 2rem;
+
+    --rayon: 0.75rem;
+    --largeur-max: 65rem;
+}
+
+/* ==============================
+   2. RESET CSS
+============================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte);
+    line-height: 1.6;
+    padding: var(--espace-moyen);
+}
+
+/* ==============================
+   3. EN-TÊTE
+============================== */
+
+.cv__entete {
+    max-width: var(--largeur-max);
+    margin: 0 auto var(--espace-grand);
+    padding: var(--espace-grand);
+    background-color: var(--couleur-principale);
+    color: var(--couleur-blanche);
+    border-radius: var(--rayon);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--espace-moyen);
+    text-align: center;
+}
+
+.cv__photo {
+    width: 9rem;
+    height: 9rem;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--couleur-blanche);
+}
+
+.cv__identite h1 {
+    font-size: 2rem;
+    margin-bottom: var(--espace-petit);
+}
+
+.cv__identite p {
+    color: var(--couleur-blanche);
+}
+
+.cv__coordonnees {
+    font-style: normal;
+}
+
+.cv__coordonnees ul {
+    list-style: none;
+}
+
+.cv__coordonnees a {
+    color: var(--couleur-blanche);
+}
+
+/* ==============================
+   4. CONTENU PRINCIPAL
+============================== */
+
+.cv {
+    max-width: var(--largeur-max);
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-moyen);
+}
+
+.cv__section {
+    background-color: var(--couleur-blanche);
+    padding: var(--espace-grand);
+    border-radius: var(--rayon);
+    border: 1px solid var(--couleur-bordure);
+}
+
+.cv__section h2 {
+    color: var(--couleur-principale);
+    font-size: 1.4rem;
+    margin-bottom: var(--espace-moyen);
+    padding-bottom: var(--espace-petit);
+    border-bottom: 2px solid var(--couleur-secondaire);
+}
+
+.cv__section p {
+    margin-bottom: var(--espace-petit);
+}
+
+/* ==============================
+   5. FORMATION ET EXPERIENCES
+============================== */
+
+.formation,
+.experience {
+    margin-bottom: var(--espace-grand);
+}
+
+.formation:last-child,
+.experience:last-child {
+    margin-bottom: 0;
+}
+
+.formation h3,
+.experience h3,
+.cv__section article h3 {
+    color: var(--couleur-secondaire);
+    margin-bottom: var(--espace-petit);
+}
+
+.experience__entreprise {
+    font-weight: bold;
+}
+
+/* ==============================
+   6. COMPETENCES
+============================== */
+
+.competences {
+    list-style: none;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espace-petit);
+}
+
+.competences__item {
+    background-color: var(--couleur-fond);
+    color: var(--couleur-principale);
+    padding: 0.5rem 1rem;
+    border-radius: var(--rayon);
+    border: 1px solid var(--couleur-bordure);
+}
+
+.competences__item--principale {
+    background-color: var(--couleur-principale);
+    color: var(--couleur-blanche);
+}
+
+/* ==============================
+   7. LISTES
+============================== */
+
+.cv__liste,
+.experience ul {
+    padding-left: var(--espace-grand);
+}
+
+/* ==============================
+   8. PIED DE PAGE
+============================== */
+
+.cv__footer {
+    max-width: var(--largeur-max);
+    margin: var(--espace-grand) auto;
+    padding: var(--espace-moyen);
+    text-align: center;
+}
+
+.cv__footer a {
+    color: var(--couleur-secondaire);
+    font-weight: bold;
+}
+
+/* ==============================
+   9. ACCESSIBILITE
+============================== */
+
+a:focus-visible {
+    outline: 3px solid #e6a23c;
+    outline-offset: 4px;
+}
+
+/* ==============================
+   10. RESPONSIVE DESIGN
+============================== */
+
+@media (min-width: 768px) {
+
+    body {
+        padding: var(--espace-grand);
+    }
+
+    .cv__entete {
+        flex-direction: row;
+        text-align: left;
+        justify-content: space-between;
+    }
+
+    .cv__identite {
+        flex: 1;
+    }
+
+    .cv__coordonnees {
+        text-align: left;
+    }
+
+    .cv {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--espace-grand);
+    }
+
+    .cv__section:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .cv__footer {
+        margin-top: var(--espace-grand);
+    }
+}
