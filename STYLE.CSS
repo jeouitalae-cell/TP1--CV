@@ -273,5 +273,15 @@ a:focus-visible {
         print-color-adjust: exact;
         -webkit-print-color-adjust: exact;
     }
+    /* Amelioration de l'affichage sur mobile */
+@media (max-width: 480px) {
+    .cv {
+        padding: 15px;
+    }
+
+    .cv__photo {
+        max-width: 120px;
+    }
+}
 }
 
